@@ -112,29 +112,6 @@ Software Engineering &nbsp;·&nbsp; AI/ML &nbsp;·&nbsp; Computer Vision &nbsp;�
 
 ---
 
-## 💼 Experience
-
-### Graduate Research Assistant — Bowling Green State University
-**Jan 2025 – May 2026**
-
-- Developed **VR-based drone training applications using Unity and C# for Meta Quest 3**
-- Designed and implemented **10+ interactive drone-training scenarios**
-- Built reusable object-oriented C# components for simulation behavior and real-time workflows
-- Performed software testing, debugging, QA, and iterative system improvements
-- Collected, validated, and analyzed **1,000+ simulation data points**
-- Collaborated with faculty and interdisciplinary research teams
-
-### Software Engineering Intern — Senecio Corporation
-**Sep 2025 – Dec 2025**
-
-- Developed full-stack application functionality using **Java, JavaScript, SQL, REST APIs & Web Services**
-- Designed and implemented an in-app **voting and rating system**
-- Developed backend business logic, REST APIs, and relational database functionality
-- Integrated frontend components with backend services and SQL operations
-- Performed debugging, root-cause analysis, software testing, and QA
-- Applied **SDLC, Git-based version control & Agile** development practices
-
----
 
 ## 📊 GitHub Stats
 
